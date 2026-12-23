@@ -1,0 +1,22 @@
+# Virtual environment and secrets
+.venv/
+.env
+
+# Local datasets
+data/raw/*
+!data/raw/retail_sample.parquet
+data/processed/*
+
+# Vector database
+chroma_db/
+
+# IDE settings
+.vscode/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+data/documents/*.pdf
+!data/documents/Censored Demand Forecasting paper.pdf
+
+.streamlit/secrets.toml
